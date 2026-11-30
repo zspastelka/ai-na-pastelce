@@ -143,8 +143,8 @@ img { max-width: 100%; height: auto; }
   box-shadow: var(--shadow-hover);
 }
 .site-section { padding: 64px 0; }
-#ze-zivota { padding-top: 40px; }
-#pro-koho { border-top: 1px solid #cbd5e1; }
+#ze-zivota { padding-top: 40px; padding-bottom: 24px; }
+#pro-koho { padding-top: 40px; border-top: 1px solid #cbd5e1; }
 .site-section-heading { margin: 0 0 26px; }
 .site-section-heading h2 {
   margin: 0;
