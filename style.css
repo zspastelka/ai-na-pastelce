@@ -151,6 +151,9 @@ img { max-width: 100%; height: auto; }
   line-height: 1.2;
   letter-spacing: -.04em;
 }
+#pro-koho .site-section-heading h2 {
+  font-size: clamp(1.65rem, 3.6vw, 2.25rem);
+}
 .site-section-heading p {
   max-width: 650px;
   margin: 10px 0 0;
