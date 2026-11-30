@@ -143,7 +143,14 @@ img { max-width: 100%; height: auto; }
   box-shadow: var(--shadow-hover);
 }
 .site-section { padding: 64px 0; }
-#pro-koho { border-top: 1px solid #e2e8f0; }
+#pro-koho { border-top: 0; }
+#pro-koho .site-container::before {
+  content: "";
+  display: block;
+  height: 1px;
+  margin-bottom: 32px;
+  background: #cbd5e1;
+}
 .site-section-heading { margin: 0 0 26px; }
 .site-section-heading h2 {
   margin: 0;
