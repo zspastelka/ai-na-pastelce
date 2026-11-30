@@ -17,9 +17,17 @@
     .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.card{background:white;border:1px solid var(--line);border-radius:21px;padding:24px;box-shadow:0 8px 24px rgba(15,23,42,.035)}.icon{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;font-size:1.45rem;margin-bottom:15px}.mint{background:#ccfbf1}.gold{background:#fef3c7}.lilac{background:#ede9fe}.rose{background:#ffe4e6}.card-heading{display:flex;align-items:center;gap:14px;margin-bottom:12px}.card-heading .icon{margin:0;flex:0 0 48px}.card-heading h3{color:var(--navy);font-size:1.2rem;margin:0}.card p{color:var(--muted);margin:0}
     .steps{display:grid;gap:14px}.step{display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:start;background:white;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 5px 18px rgba(15,23,42,.025)}.num{width:36px;height:36px;border-radius:50%;background:var(--navy);color:white;display:grid;place-items:center;font-weight:800}.step h3{margin:0 0 6px;color:var(--navy);font-size:1.05rem}.step p{margin:0;color:var(--muted)}
     .callout{border-left:4px solid #e5bd4e;background:#fff8e5;padding:17px 20px;border-radius:0 14px 14px 0;color:#66562c;margin-top:18px}.callout strong{color:var(--navy)}
+    .project-card{background:linear-gradient(125deg,#eef2ff 0%,#f0fdfa 100%);border:1px solid #c7d2fe;border-radius:22px;padding:24px;display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;box-shadow:0 10px 28px rgba(30,58,138,.07);position:relative;overflow:hidden;margin-top:18px}
+    .project-card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--teal)}
+    .project-tag{display:inline-flex;border-radius:999px;padding:5px 10px;background:#ccfbf1;color:#115e59;font-size:.76rem;font-weight:800;margin-bottom:9px}
+    .project-card h3{margin:0 0 8px;color:var(--navy);font-size:1.35rem}
+    .project-card p{margin:0;color:#475569}
+    .project-link{display:inline-flex;margin-top:16px;color:var(--blue);font-weight:850;text-decoration:underline;text-underline-offset:4px}
+    .project-art{background:linear-gradient(135deg,#d7f0e8,#fff1c7);border-radius:18px;min-height:130px;display:grid;place-items:center;font-size:3.2rem}
+
     .challenge{background:linear-gradient(130deg,#172554,#1e3a8a);color:white;border-radius:22px;padding:27px;box-shadow:0 10px 28px rgba(30,58,138,.07)}.challenge h2{color:white;margin:0 0 8px;font-size:1.7rem}.challenge p,.challenge li{color:#e3eaf2}.challenge ul{padding-left:21px}.challenge li{margin:7px 0}.pill{display:inline-flex;align-items:center;text-decoration:none;background:var(--yellow);color:var(--navy);font-weight:850;padding:10px 15px;border-radius:12px;white-space:nowrap}.pill:hover{filter:brightness(.96)}
     footer{background:var(--navy);color:#cbd5e1;padding:25px 0;font-size:.9rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.foot a{color:#dbeafe;text-decoration:none;font-weight:650}.foot a:hover{text-decoration:underline}
-    @media(max-width:700px){.nav{padding:14px 0;align-items:flex-start;flex-direction:column}.section-head{display:block}.section-head p{margin-top:8px}.grid{grid-template-columns:1fr}.hero{padding:48px 0}.wrap{width:min(100% - 28px,1080px)}.intro{padding:19px}.step{padding:14px}}
+    @media(max-width:700px){.nav{padding:14px 0;align-items:flex-start;flex-direction:column}.section-head{display:block}.section-head p{margin-top:8px}.grid,.project-card{grid-template-columns:1fr}.hero{padding:48px 0}.wrap{width:min(100% - 28px,1080px)}.intro{padding:19px}.step{padding:14px}}
   </style>
 </head>
 <body>
@@ -41,7 +49,15 @@
         <article class="card"><div class="card-heading"><div class="icon lilac">🌗</div><h3>Světlo a stíny</h3></div><p>Všímej si odlesků, stínů a perspektivy. Odpovídají tomu, jak je scéna nasvícená?</p></article>
         <article class="card"><div class="card-heading"><div class="icon rose">🧩</div><h3>Souvislosti</h3></div><p>Odpovídá obrázek popisku, místu a události? Není fotografie použitá v jiném kontextu?</p></article>
       </div>
-      <div class="callout"><strong>Pozor:</strong> AI obrázky jsou stále přesvědčivější a také skutečné fotografie mohou být upravené. Podle samotných vizuálních znaků proto nikdy nedělej konečný závěr.</div>
+      <div class="project-card">
+        <div>
+          <div class="project-tag">🧑‍🎨 Žákovský projekt</div>
+          <h3>Odhalujeme nesrovnalosti v AI obrázcích</h3>
+          <p>Žáci hledali zvláštní detaily a chyby ve vygenerovaných obrázcích. Zjisti, čeho si všimli a proč nestačí obrázku jen věřit.</p>
+          <a class="project-link" href="https://zspastelka.github.io/Odhalujeme-nesrovnalosti-v-AI-obrazcich/" target="_blank" rel="noopener noreferrer">Prohlédnout žákovský projekt ↗</a>
+        </div>
+        <div class="project-art" aria-hidden="true">🕵️‍♀️ 🔎 🖼️</div>
+      </div>
     </section>
 
     <section class="section">
