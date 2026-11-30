@@ -151,9 +151,21 @@ img { max-width: 100%; height: auto; }
   line-height: 1.2;
   letter-spacing: -.04em;
 }
+#pro-koho .site-section-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 24px;
+}
 #pro-koho .site-section-heading h2 {
+  flex: 0 0 auto;
   font-size: clamp(1.35rem, 3vw, 2rem);
   white-space: nowrap;
+}
+#pro-koho .site-section-heading p {
+  max-width: none;
+  margin: 0;
+  font-size: 1rem;
 }
 @media (max-width: 420px) {
   #pro-koho .site-section-heading h2 {
