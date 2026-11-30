@@ -11,14 +11,14 @@
     header{background:var(--navy);color:white}.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:850;text-decoration:none;font-size:1.15rem;display:flex;gap:10px;align-items:center}.mark{display:grid;place-items:center;width:38px;height:38px;border-radius:13px;background:var(--yellow);color:var(--navy)}.back{color:#dbeafe;text-decoration:none;font-weight:650}.back:hover{text-decoration:underline}
     .hero{background:linear-gradient(130deg,#172554,#1e3a8a);color:white;padding:58px 0 64px}.eyebrow{color:#fde68a;font-size:.78rem;font-weight:850;letter-spacing:.12em;text-transform:uppercase}.hero h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.05;letter-spacing:-.05em;margin:14px 0}.hero p{color:#dbeafe;max-width:700px;font-size:1.1rem;margin:0}
     main{padding:0 0 24px}section{padding:42px 0}.intro{background:white;border:1px solid var(--line);border-radius:21px;padding:24px;margin-top:-30px;box-shadow:0 8px 24px rgba(15,23,42,.035)}.intro strong{color:var(--navy)}
-    .section-head{margin-bottom:20px}.section-head h2{color:var(--navy);font-size:1.9rem;letter-spacing:-.035em;line-height:1.2;margin:0 0 8px}.lead{color:var(--muted);margin:0 0 20px}
+    .section-head{display:flex;justify-content:space-between;gap:24px;align-items:end;margin-bottom:20px}.section-head h2{color:var(--navy);font-size:1.9rem;letter-spacing:-.035em;line-height:1.2;margin:0}.section-head p{max-width:530px;color:var(--muted);margin:0}.lead{color:var(--muted);margin:0 0 20px}
     .section>h2{color:var(--navy);font-size:1.9rem;letter-spacing:-.035em;line-height:1.2;margin:0 0 20px}
     .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.card{background:white;border:1px solid var(--line);border-radius:21px;padding:24px;box-shadow:0 8px 24px rgba(15,23,42,.035)}.icon{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;font-size:1.45rem;margin-bottom:15px}.mint{background:#ccfbf1}.gold{background:#fef3c7}.lilac{background:#ede9fe}.rose{background:#ffe4e6}.card h3{color:var(--navy);font-size:1.2rem;margin:0 0 7px}.card p{color:var(--muted);margin:0}
     .steps{display:grid;gap:14px}.step{display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:start;background:white;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 5px 18px rgba(15,23,42,.025)}.num{width:36px;height:36px;border-radius:50%;background:var(--navy);color:white;display:grid;place-items:center;font-weight:800}.step h3{margin:0 0 6px;color:var(--navy);font-size:1.05rem}.step p{margin:0;color:var(--muted)}
     .callout{border-left:4px solid #e5bd4e;background:#fff8e5;padding:17px 20px;border-radius:0 14px 14px 0;color:#66562c;margin-top:18px}.callout strong{color:var(--navy)}
     .challenge{background:linear-gradient(130deg,#172554,#1e3a8a);color:white;border-radius:22px;padding:27px;box-shadow:0 10px 28px rgba(30,58,138,.07)}.challenge h2{color:white;margin:0 0 8px;font-size:1.7rem}.challenge p,.challenge li{color:#e3eaf2}.challenge ul{padding-left:21px}.challenge li{margin:7px 0}.pill{display:inline-flex;align-items:center;text-decoration:none;background:var(--yellow);color:var(--navy);font-weight:850;padding:10px 15px;border-radius:12px;white-space:nowrap}.pill:hover{filter:brightness(.96)}
     footer{background:var(--navy);color:#cbd5e1;padding:25px 0;font-size:.9rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.foot a{color:#dbeafe;text-decoration:none;font-weight:650}.foot a:hover{text-decoration:underline}
-    @media(max-width:700px){.nav{padding:14px 0;align-items:flex-start;flex-direction:column}.section-head p{margin-top:8px}.grid{grid-template-columns:1fr}.hero{padding:48px 0}.wrap{width:min(100% - 28px,1080px)}.intro{padding:19px}.step{padding:14px}}
+    @media(max-width:700px){.nav{padding:14px 0;align-items:flex-start;flex-direction:column}.section-head{display:block}.section-head p{margin-top:8px}.grid{grid-template-columns:1fr}.hero{padding:48px 0}.wrap{width:min(100% - 28px,1080px)}.intro{padding:19px}.step{padding:14px}}
   </style>
 </head>
 <body>
@@ -26,13 +26,13 @@
   <section class="hero"><div class="wrap">
       <div class="eyebrow">Objevuj a přemýšlej</div>
       <h1>Staň se AI detektivem</h1>
-      <p>Na této stránce se naučíš odhalovat podezřelé detaily v obrázcích a videích, ověřovat informace z různých zdrojů a přemýšlet nad tím, čemu můžeš věřit. Vyzkoušej si detektivní úkoly a zjisti, jak se nenechat zmást prvním dojmem.</p>
+      <p>Obrázky, videa i zprávy mohou působit přesvědčivě, přesto nemusí zachycovat skutečnost. Nauč se všímat si detailů, hledat souvislosti, ověřovat informace z různých zdrojů a přemýšlet nad tím, čemu můžeš věřit. Důležité je nenechat se zmást prvním dojmem a umět si informace ověřit.</p>
     </div></section>
   <main class="wrap">
     
 
     <section class="section">
-      <h2>🕵️ Co může být podezřelé?</h2>
+      <div class="section-head"><h2>🕵️ Co může být podezřelé?</h2><p>Na této stránce se naučíš odhalovat podezřelé detaily v obrázcích a videích, ověřovat informace z různých zdrojů a přemýšlet nad tím, čemu můžeš věřit. Vyzkoušej si detektivní úkoly a zjisti, jak se nenechat zmást prvním dojmem.</p></div>
       
       <div class="grid">
         <article class="card"><div class="icon mint">🖐️</div><h3>Neobvyklé detaily</h3><p>Podívej se na ruce, prsty, zuby, šperky nebo drobné předměty. Někdy nedávají smysl.</p></article>
