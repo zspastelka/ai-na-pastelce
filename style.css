@@ -143,6 +143,7 @@ img { max-width: 100%; height: auto; }
   box-shadow: var(--shadow-hover);
 }
 .site-section { padding: 64px 0; }
+#ze-zivota { padding-top: 40px; }
 #pro-koho { border-top: 0; }
 #pro-koho .site-container::before {
   content: "";
