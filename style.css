@@ -152,7 +152,13 @@ img { max-width: 100%; height: auto; }
   letter-spacing: -.04em;
 }
 #pro-koho .site-section-heading h2 {
-  font-size: clamp(1.65rem, 3.6vw, 2.25rem);
+  font-size: clamp(1.35rem, 3vw, 2rem);
+  white-space: nowrap;
+}
+@media (max-width: 420px) {
+  #pro-koho .site-section-heading h2 {
+    font-size: clamp(1.1rem, 5vw, 1.35rem);
+  }
 }
 .site-section-heading p {
   max-width: 650px;
