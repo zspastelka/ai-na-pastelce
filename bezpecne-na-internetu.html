@@ -26,6 +26,11 @@
     .feature h2{margin:0 0 10px;color:var(--navy);font-size:1.7rem}
     .feature p{margin:0;color:#475569}
     .feature-art{background:linear-gradient(135deg,#d7f0e8,#fff1c7);border-radius:18px;min-height:170px;display:grid;place-items:center;font-size:4.5rem}
+    .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+    .step{background:white;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 5px 18px rgba(15,23,42,.025)}
+    .num{width:30px;height:30px;border-radius:50%;background:var(--navy);color:white;display:grid;place-items:center;font-weight:800;margin-bottom:12px}
+    .step h3{margin:0 0 6px;color:var(--navy);font-size:1.05rem}
+    .step p{margin:0;color:var(--muted);font-size:.94rem}
     main{padding:38px 0 64px}.section-head{display:flex;justify-content:space-between;gap:64px;align-items:center;margin:0 0 22px}.section-head h2{font-size:1.7rem;margin:0;color:var(--navy)}.section-head p{max-width:530px;margin:0;color:var(--muted)}
     .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:18px;margin:22px 0 42px}
     .activity-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -49,7 +54,7 @@
     .foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
     .foot a{color:#dbeafe;text-decoration:underline;font-weight:400}
     .foot a:hover{text-decoration:none}
-    @media(max-width:700px){.activity-grid{grid-template-columns:1fr}.feature{grid-template-columns:1fr}.nav{padding:14px 0;align-items:flex-start;flex-direction:column}.hero{padding:48px 0}.wrap{width:min(100% - 28px,1080px)}.section-head{display:block}.section-head p{margin-top:24px}.card{padding:20px}}
+    @media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:700px){.activity-grid{grid-template-columns:1fr}.feature{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.step{padding:14px}.nav{padding:14px 0;align-items:flex-start;flex-direction:column}.hero{padding:48px 0}.wrap{width:min(100% - 28px,1080px)}.section-head{display:block}.section-head p{margin-top:24px}.card{padding:20px}}
   </style>
 </head>
 <body>
@@ -103,9 +108,18 @@
         </ul>
       </div>
     </section>
-    <div class="callout">
-      <strong>Malá detektivní výzva:</strong> Narazíš na překvapivou zprávu nebo video? Než ho pošleš dál, zastav se. Kdo je autorem? Kde se informace objevila poprvé? Potvrzuje ji ještě někdo důvěryhodný?
-    </div>
+    <section>
+      <div class="section-head">
+        <h2>🧭 Malá detektivní výzva</h2>
+        <p>Narazíš na překvapivou zprávu nebo video? Než ho pošleš dál, projdi si tyto čtyři kroky.</p>
+      </div>
+      <div class="steps">
+        <div class="step"><div class="num">1</div><div><h3>Zastav se</h3><p>Nesdílej obsah hned. Zamysli se, jestli v tobě nevyvolává silné emoce nebo překvapení.</p></div></div>
+        <div class="step"><div class="num">2</div><div><h3>Najdi autora</h3><p>Kdo zprávu nebo video zveřejnil? Je jasné, odkud informace pochází?</p></div></div>
+        <div class="step"><div class="num">3</div><div><h3>Ověř původ</h3><p>Kde se informace objevila poprvé? Najdeš původní zdroj?</p></div></div>
+        <div class="step"><div class="num">4</div><div><h3>Porovnej informace</h3><p>Potvrzuje zprávu ještě někdo důvěryhodný a nezávislý?</p></div></div>
+      </div>
+    </section>
     <section>
       <div class="section-head">
         <h2>Kam se podívat, když chceš vědět víc</h2>
