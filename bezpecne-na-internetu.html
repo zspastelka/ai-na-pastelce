@@ -26,11 +26,15 @@
     .feature h2{margin:0 0 10px;color:var(--navy);font-size:1.7rem}
     .feature p{margin:0;color:#475569}
     .feature-art{background:linear-gradient(135deg,#d7f0e8,#fff1c7);border-radius:18px;min-height:170px;display:grid;place-items:center;font-size:4.5rem}
-    .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.rules-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.rules-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
     .step{background:white;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 5px 18px rgba(15,23,42,.025)}
     .num{width:30px;height:30px;border-radius:50%;background:var(--navy);color:white;display:grid;place-items:center;font-weight:800;margin-bottom:12px}
     .step h3{margin:0 0 6px;color:var(--navy);font-size:1.05rem}
     .step p{margin:0;color:var(--muted);font-size:.94rem}
+    .rules-grid .card-heading{display:flex;align-items:center;gap:14px;margin-bottom:6px}
+    .rules-grid .card-heading .card-icon{margin:0;flex:0 0 48px}
+    .rules-grid .card-heading h3{color:var(--navy);font-size:1.2rem;margin:0}
+    .rules-grid .card p{margin:0;color:var(--muted)}
     main{padding:38px 0 64px}.section-head{display:flex;justify-content:space-between;gap:64px;align-items:center;margin:0 0 22px}.section-head h2{font-size:1.7rem;margin:0;color:var(--navy)}.section-head h2.detective-challenge-title{font-size:1.9rem;letter-spacing:-.035em;line-height:1.2}.section-head p{max-width:530px;margin:0;color:var(--muted)}
     .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:18px;margin:22px 0 42px}
     .activity-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -98,12 +102,12 @@
         <h2>5 pravidel bezpečného používání AI</h2>
         <p>Zapamatuj si je, než začneš s AI pracovat.</p>
       </div>
-      <div class="steps rules-grid">
-        <div class="step"><div class="num">1</div><div><h3>Nesdílej osobní údaje</h3><p>Do AI nezadávej hesla, adresu, telefonní číslo ani citlivé informace o sobě nebo druhých.</p></div></div>
-        <div class="step"><div class="num">2</div><div><h3>Ověřuj důležité informace</h3><p>AI se může mýlit nebo si odpověď vymyslet. Porovnej ji s dalšími důvěryhodnými zdroji.</p></div></div>
-        <div class="step"><div class="num">3</div><div><h3>Nevěř automaticky obrázkům a videím</h3><p>Mohou být upravené nebo vytvořené umělou inteligencí.</p></div></div>
-        <div class="step"><div class="num">4</div><div><h3>Respektuj ostatní</h3><p>Nevytvářej ani nešiř falešné či ponižující obrázky a videa skutečných lidí.</p></div></div>
-        <div class="step"><div class="num">5</div><div><h3>Když si nejsi jistý, poraď se</h3><p>Obrať se na rodiče, učitele nebo jiného dospělého, kterému důvěřuješ.</p></div></div>
+      <div class="cards rules-grid">
+        <article class="card"><div class="card-heading"><div class="card-icon mint">🔐</div><h3>Nesdílej osobní údaje</h3></div><p>Do AI nezadávej hesla, adresu, telefonní číslo ani citlivé informace o sobě nebo druhých.</p></article>
+        <article class="card"><div class="card-heading"><div class="card-icon gold">🔎</div><h3>Ověřuj důležité informace</h3></div><p>AI se může mýlit nebo si odpověď vymyslet. Porovnej ji s dalšími důvěryhodnými zdroji.</p></article>
+        <article class="card"><div class="card-heading"><div class="card-icon lilac">🖼️</div><h3>Nevěř automaticky obrázkům a videím</h3></div><p>Mohou být upravené nebo vytvořené umělou inteligencí.</p></article>
+        <article class="card"><div class="card-heading"><div class="card-icon gold">🤝</div><h3>Respektuj ostatní</h3></div><p>Nevytvářej ani nešiř falešné či ponižující obrázky a videa skutečných lidí.</p></article>
+        <article class="card"><div class="card-heading"><div class="card-icon mint">💬</div><h3>Když si nejsi jistý, poraď se</h3></div><p>Obrať se na rodiče, učitele nebo jiného dospělého, kterému důvěřuješ.</p></article>
       </div>
     </section>
     <section>
