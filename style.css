@@ -269,6 +269,7 @@ img { max-width: 100%; height: auto; }
   .hero-art { min-height: 240px; }
   .site-section-heading { display: block; }
   .site-section-heading > p { margin-top: 10px; }
+  #vystupy-zaku .site-section-heading > p { margin-top: 14px; }
   .audience { grid-template-columns: 1fr; }
 }
 
