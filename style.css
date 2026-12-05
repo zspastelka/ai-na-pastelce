@@ -192,7 +192,7 @@ img { max-width: 100%; height: auto; }
   background: var(--white);
   box-shadow: var(--shadow-card);
 }
-.card-heading-icon { display: inline-block; margin-right: 7px; font-size: 1.15em; vertical-align: -0.08em; }
+.card-heading-icon { display: inline-grid; vertical-align: middle; width: 42px; height: 42px; margin: 0 9px 0 0; border-radius: 13px; font-size: 1.35rem; }
 .site-card h3 {
   margin: 0 0 8px;
   color: var(--navy);
