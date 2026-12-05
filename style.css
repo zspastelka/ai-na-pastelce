@@ -261,6 +261,7 @@ img { max-width: 100%; height: auto; }
 .site-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .site-card { min-height: 220px; }
 .card-icon { width: 54px; height: 54px; display: grid; place-items: center; border-radius: 17px; font-size: 1.65rem; margin-bottom: 18px; }
+.site-card h3 .card-heading-icon { display: inline-grid; vertical-align: middle; margin-bottom: 0; }
 .mint { background: var(--mint); } .gold { background: var(--gold); } .lilac { background: var(--lilac); } .rose { background: var(--rose); } .sky { background: var(--sky); } .green { background: var(--green); }
 .feature { background: #eef2ff; }
 .feature-box { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; align-items: center; background: var(--white); border: 1px solid #dbeafe; border-radius: var(--radius-xl); padding: 34px; }
