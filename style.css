@@ -250,8 +250,8 @@ img { max-width: 100%; height: auto; }
 .b3 { bottom: 12px; left: 54px; background: var(--rose); }
 .b4 { bottom: 34px; right: 26px; background: var(--sky); }
 .site-section-heading { display: flex; justify-content: space-between; align-items: end; gap: 24px; margin-bottom: 28px; }
-#vystupy-zaku .site-section-heading { justify-content: flex-start; align-items: center; column-gap: 14px; }
-#vystupy-zaku .site-section-heading > p { margin: 0; text-align: right; }
+#vystupy-zaku .site-section-heading { display: block; }
+#vystupy-zaku .site-section-heading > p { margin: 14px 0 0; text-align: left; max-width: 650px; }
 .site-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .site-card { min-height: 220px; }
 .card-icon { width: 54px; height: 54px; display: grid; place-items: center; border-radius: 17px; font-size: 1.65rem; margin-bottom: 18px; }
