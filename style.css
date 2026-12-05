@@ -251,6 +251,7 @@ img { max-width: 100%; height: auto; }
 .b4 { bottom: 34px; right: 26px; background: var(--sky); }
 .site-section-heading { display: flex; justify-content: space-between; align-items: end; gap: 24px; margin-bottom: 28px; }
 #vystupy-zaku .site-section-heading { justify-content: flex-start; align-items: center; column-gap: 14px; }
+#vystupy-zaku .site-section-heading > p { margin: 0; }
 .site-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .site-card { min-height: 220px; }
 .card-icon { width: 54px; height: 54px; display: grid; place-items: center; border-radius: 17px; font-size: 1.65rem; margin-bottom: 18px; }
