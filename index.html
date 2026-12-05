@@ -6,7 +6,7 @@
   <meta name="description" content="AI na Pastelce – vzdělávací portál o umělé inteligenci pro žáky, učitele a rodiče.">
   <meta name="theme-color" content="#172554">
   <title>AI na Pastelce | Objevujeme svět umělé inteligence</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=20261205-3">
   <style>
     .welcome-section { padding: 30px 0 34px; background: #fff; border-bottom: 1px solid #e2e8f0; }
     .welcome-inner { display: grid; grid-template-columns: minmax(220px, .72fr) minmax(0, 1.28fr); align-items: center; gap: 36px; }
@@ -61,6 +61,13 @@
     @media (max-width: 900px) { .student-work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (max-width: 520px) { .student-work-grid { grid-template-columns: 1fr; } .student-work-card img { height: 220px; } }
   </style>
+
+<style id="student-work-heading-fix">
+  #vystupy-zaku .site-section-heading { display: grid !important; grid-template-columns: max-content minmax(0, 1fr) !important; align-items: center !important; justify-content: start !important; column-gap: 14px !important; gap: 14px !important; }
+  #vystupy-zaku .site-section-heading > h2, #vystupy-zaku .site-section-heading > p { margin: 0 !important; }
+  #vystupy-zaku .site-section-heading > p { max-width: none !important; }
+  @media (max-width: 760px) { #vystupy-zaku .site-section-heading { display: block !important; } #vystupy-zaku .site-section-heading > p { margin-top: 10px !important; } }
+</style>
 </head>
 <body>
   <header class="site-header">
