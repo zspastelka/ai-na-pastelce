@@ -1,7 +1,7 @@
 .welcome-section { padding: 30px 0 34px; background: #fff; border-bottom: 1px solid #e2e8f0; }
     .welcome-inner { display: grid; grid-template-columns: minmax(220px, .72fr) minmax(0, 1.28fr); align-items: center; gap: 36px; }
     .welcome-label { margin: 0 0 7px; color: #0f766e; font-size: .76rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
-    .welcome-section h1 { margin: 0; color: #172554; font-size: clamp(1.65rem, 3vw, 2.15rem); line-height: 1.18; letter-spacing: -.035em; }
+    .welcome-section h2 { margin: 0; color: #172554; font-size: clamp(1.65rem, 3vw, 2.15rem); line-height: 1.18; letter-spacing: -.035em; }
     .welcome-copy p { margin: 0; color: #475569; font-size: 1rem; }
     .welcome-copy p + p { margin-top: 9px; }
     @media (max-width: 760px) { .welcome-inner { grid-template-columns: 1fr; gap: 12px; } }
